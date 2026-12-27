@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posture Detector</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1>Posture Detector</h1>
+        <p>Stand sideways to the camera for the clearest head and torso feedback.</p>
+        <div class="camera">
+          <video id="video" autoplay playsinline muted></video>
+          <canvas id="canvas"></canvas>
+        </div>
+      </section>
+      <aside class="panel">
+        <div id="score" class="score">--</div>
+        <div id="status" class="status">Waiting</div>
+        <canvas id="history" width="320" height="110" aria-label="Posture score history"></canvas>
+        <ul id="feedback">
+          <li>Start the camera to begin.</li>
+        </ul>
+        <p id="message"></p>
+        <button id="start">Start monitoring</button>
+        <button id="stop" class="secondary" disabled>Stop monitoring</button>
+      </aside>
+    </main>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
